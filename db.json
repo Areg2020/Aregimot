@@ -1,0 +1,113 @@
+{
+    "pizzas" :[
+        {
+            "id": "5ef4",
+            "name": "peperoni",
+            "img": "https://png.pngtree.com/png-vector/20240131/ourlarge/pngtree-peperoni-pizza-isolated-on-white-b-background-png-image_11598095.png",
+            "metod": "by hand",
+            "ingridients" :
+                {
+                    "cheese": "80gm",
+                    "sugar": "50gm",
+                    "salt": "90gm"
+                }
+        },
+        {
+            "id": "5ef4",
+            "name": "peperoni",
+            "img": "https://png.pngtree.com/png-vector/20250220/ourmid/pngtree-margherita-pizza-white-background-png-image_15542507.png",
+            "metod": "by hand",
+            "ingridients" :
+                {
+                    "cheese": "80gm",
+                    "sugar": "50gm",
+                    "salt": "90gm"
+                }
+            
+        },
+        {
+            "id": "5ef4",
+            "name": "peperoni",
+            "img": "https://pizzeria-resturent.vercel.app/img/hero_p-removebg-preview.png",
+            "metod": "by hand",
+            "ingridients" :
+                {
+                    "cheese": "80gm",
+                    "sugar": "50gm",
+                    "salt": "90gm"
+                }
+        },
+        {
+            "id": "5ef4",
+            "name": "peperoni",
+            "img": "https://png.pngtree.com/png-vector/20240131/ourlarge/pngtree-peperoni-pizza-isolated-on-white-b-background-png-image_11598095.png",
+            "metod": "by hand",
+            "ingridients" :
+                {
+                    "cheese": "80gm",
+                    "sugar": "50gm",
+                    "salt": "90gm"
+                }
+        },
+        {
+            "id": "5ef4",
+            "name": "peperoni",
+            "img": "https://png.pngtree.com/png-vector/20240131/ourlarge/pngtree-peperoni-pizza-isolated-on-white-b-background-png-image_11598095.png",
+            "metod": "by hand",
+            "ingridients" :
+                {
+                    "cheese": "80gm",
+                    "sugar": "50gm",
+                    "salt": "90gm"
+                }
+        },
+        {
+            "id": "5ef4",
+            "name": "peperoni",
+            "img": "https://png.pngtree.com/png-vector/20240131/ourlarge/pngtree-peperoni-pizza-isolated-on-white-b-background-png-image_11598095.png",
+            "metod": "by hand",
+            "ingridients" :
+                {
+                    "cheese": "80gm",
+                    "sugar": "50gm",
+                    "salt": "90gm"
+                }
+        },
+        {
+            "id": "5ef4",
+            "name": "peperoni",
+            "img": "https://png.pngtree.com/png-vector/20240131/ourlarge/pngtree-peperoni-pizza-isolated-on-white-b-background-png-image_11598095.png",
+            "metod": "by hand",
+            "ingridients" :
+                {
+                    "cheese": "80gm",
+                    "sugar": "50gm",
+                    "salt": "90gm"
+                }
+        },
+        {
+            "id": "5ef4",
+            "name": "peperoni",
+            "img": "https://png.pngtree.com/png-vector/20240131/ourlarge/pngtree-peperoni-pizza-isolated-on-white-b-background-png-image_11598095.png",
+            "metod": "by hand",
+            "ingridients" :
+                {
+                    "cheese": "80gm",
+                    "sugar": "50gm",
+                    "salt": "90gm"
+                }
+        },
+        {
+            "id": "5ef4",
+            "name": "peperoni",
+            "img": "https://png.pngtree.com/png-vector/20240131/ourlarge/pngtree-peperoni-pizza-isolated-on-white-b-background-png-image_11598095.png",
+            "metod": "by hand",
+            "ingridients" :
+                {
+                    "cheese": "80gm",
+                    "sugar": "50gm",
+                    "salt": "90gm"
+                }
+        }
+    ]
+}
